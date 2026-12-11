@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}{{ 'Create account' if mode=='register' else 'Sign in' }} · FitTrack Pro{% endblock %}
+{% block content %}<div class="auth-wrap"><div class="auth-aside"><div class="auth-logo"><i class="bi bi-lightning-charge-fill"></i> FITTRACK PRO</div><div><p class="eyebrow">YOUR FITNESS, IN FOCUS</p><h1>Small steps.<br><span>Stronger you.</span></h1><p class="muted">One place to plan training, understand your nutrition and celebrate progress.</p></div><div class="auth-points"><div><i class="bi bi-activity"></i> Training journal</div><div><i class="bi bi-egg-fried"></i> Nutrition insights</div><div><i class="bi bi-graph-up-arrow"></i> Progress tracking</div></div></div>
+<div class="auth-form"><p class="eyebrow">{{ 'GET STARTED' if mode=='register' else 'WELCOME BACK' }}</p><h2>{{ 'Create your account' if mode=='register' else 'Sign in to FitTrack' }}</h2><p class="muted">{{ 'Start building a routine that works for you.' if mode=='register' else 'Your fitness journey continues here.' }}</p>
+<form method="post" class="mt-4">
+{% if mode=='register' %}<label class="form-label">Full name</label><input class="form-control mb-3" name="name" placeholder="Your name" required maxlength="80">{% endif %}
+<label class="form-label">Email address</label><input class="form-control mb-3" type="email" name="email" placeholder="you@example.com" required>
+<label class="form-label">Password</label><input class="form-control mb-3" type="password" name="password" placeholder="At least 8 characters" required minlength="8">
+{% if mode=='register' %}<label class="form-label">Confirm password</label><input class="form-control mb-3" type="password" name="confirm_password" placeholder="Repeat password" required minlength="8">{% endif %}
+<button class="btn btn-primary w-100 py-2 mt-2">{{ 'Create account' if mode=='register' else 'Sign in' }} <i class="bi bi-arrow-right"></i></button></form>
+<p class="switch-auth">{% if mode=='register' %}Already have an account? <a href="{{ url_for('login') }}">Sign in</a>{% else %}New to FitTrack? <a href="{{ url_for('register') }}">Create an account</a>{% endif %}</p>
+<p class="tiny-note"><i class="bi bi-shield-lock"></i> Your password is securely hashed before storage.</p></div></div>{% endblock %}
