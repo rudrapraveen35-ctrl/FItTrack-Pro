@@ -1,0 +1,674 @@
+Last login: Fri Dec 11 13:45:40 on ttys000
+saicharanls@sais-MacBook-Air-1654 ~ % python3 -m venv venv
+saicharanls@sais-MacBook-Air-1654 ~ % source venv/bin/activate
+(venv) saicharanls@sais-MacBook-Air-1654 ~ % pip install -r requirements.txt
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'
+(venv) saicharanls@sais-MacBook-Air-1654 ~ % cd ~/Downloads
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % ls
+\.pdf
+01AP0303_Programming_with_Python_Complete_Lab_Manual.pdf
+01AP0303_Project_Report_Preparation_Guideline.pdf
+0ffa2a1e-a9fa-4f69-9b59-1bc3a23bf9d8.docx
+1_sp-bse-CASH_INDEX_2026-05-27_13-10-36.png
+136205_e1c6e483.docx
+136205_e1c6e483.pdf
+136205_e1c6e48399.docx
+2026_04_02_17_46_11_760.pdf
+2026_04_02_22_49_34_456.pdf
+3.8.6.dmg
+4550944029_statement-2.pdf
+4550944029_statement.pdf
+Aadhar Cards
+Academics 01.15.52
+ai-realm-website.zip
+android-studio-panda4-patch1-mac_arm.dmg
+app.py
+Ass 1 @.pdf
+assignment_edited.pdf
+assignment_handwritten_edit.pdf
+Assignment2RandomVariableProbabilityDistributionpdf__2026_08_12_10_35_53.pdf
+Assignmentsdocx__2026_04_02_10_55_38.docx
+attendance_2026-11-07.csv
+attendance_2026-12-03_to_2026-12-03-2.xlsx
+attendance_2026-12-03_to_2026-12-03.xlsx
+attendance_2026-12-08_to_2026-12-08.xlsx
+attendance_web_project
+attendance_web.zip
+aws-academy-graduate-generative-ai-foundations-trai.png
+AWSAcademy12NEW20261119-20-f5w9lu.pdf
+Backup-codes-saicharanls999.txt
+BES FINAL.pdf.pdf
+Bonafide_compressed.pdf
+Bus .pptx
+capstone_python_learning_platform_complete_qa_ultra_micro.pdf
+certificates
+Chapter1_2_3pdf__2026_03_08_11_34_58.pdf
+Chapter1_Numbersystemandcodes_1pptx__2026_01_22_23_35_58.pptx
+Chapter1_Numbersystemandcodes_1pptx__2026_03_08_11_35_27.pptx
+Chapter456pptx__2026_03_08_11_36_33.pptx
+ChatGPT Image Apr 17, 2026 at 10_55_03 AM.png
+ChatGPT Image Aug 7, 2026 at 06_12_56 PM.png
+ChatGPT Image Aug 7, 2026 at 06_19_00 PM.png
+ChatGPT Image Aug 7, 2026 at 06_28_51 PM.png
+ChatGPT Image Aug 7, 2026 at 06_53_29 PM.png
+ChatGPT Image Aug 7, 2026 at 06_53_30 PM.png
+ChatGPT Image Jul 18, 2026 at 06_06_02 PM.png
+ChatGPT Image Jul 18, 2026 at 06_06_28 PM.png
+ChatGPT Image Jul 18, 2026 at 06_11_20 PM.png
+ChatGPT Image Mar 21, 2026 at 02_02_29 AM.png
+ChatGPT Image Mar 25, 2026 at 10_18_56 AM.png
+ChatGPT Image Mar 25, 2026 at 10_21_32 AM.png
+ChatGPT Image Mar 5, 2026 at 01_43_03 AM.png
+Cheque.jpeg
+CLA MAJOR PROJECT REPORT 6025 om.pdf
+Claude-2.dmg
+Claude.dmg
+Codex.dmg
+copy_of_welcome_to_colab.py
+Correlation_and_Regression.pptx
+Correlation-and-Regression.pptx
+CSS Part1 (Qs) (1).pdf
+DB.Browser.for.SQLite-v3.13.1.dmg
+DBMS (Mini Project-6).pptx
+DBMS (Minor Project-1).pptx
+dbms code of unit-1.docx
+DBMS.pdf
+DBMS01AP0302bplpdf__2026_07_23_12_00_21.pdf
+Discord.dmg
+DocScanner 15 Apr 2026 9-38 pm.pdf
+drive-download-20260411T060614Z-3-001
+DS.pdf
+DSA - 01AP0301-2.pdf
+DSA - 01AP0301-3.pdf
+DSA - 01AP0301-4.pdf
+DSA - 01AP0301-5.pdf
+DSA - 01AP0301.pdf
+DSA - 2.pdf
+DSA EXPEEEE
+DSA Mini Task - 1.docx
+DSA Mini Task - 2.docx
+DSA_EXP-4,5,6 padma.pdf
+DSA.pdf
+E96A699C-1CD4-42DD-AF35-3F2E68E47302.MP4
+Employee_Diagram.drawio
+Employee_Management_System_ER_Diagram.drawio
+Employee_Management_System_Hackathon_PPT.pptx
+Exp_ 6_student.docx
+Exp_5s-2.docx
+Exp_5s.docx
+Exp-1.docx
+Exp-2(3).docx
+Exp1.ipynb
+Fee Structure_compressed_compressed.pdf
+Fee Structure_compressed-2.pdf
+Fee Structure_compressed.pdf
+fee structure.pdf
+FeesDetail-2.PDF
+FeesDetail.PDF
+file encryptor.pptx
+File_Encryptor_Presentation.pptx
+files.zip
+final c.pdf.pdf
+FINAL LAB C++
+foodiehub_gui.py
+foodiehub.db
+Gemini_Generated_Image_dlccl5dlccl5dlcc.png
+Gemini_Generated_Image_tok92btok92btok9.png
+GUNA_removed-2.pdf
+GUNA_removed.pdf
+Hospital Management System copy.pptx
+HospitalManagementSystem.pptx
+Hostel Fee Notice 2026-27.pdf
+Hostel Management Report-2.docx
+Hostel Management Report-2.pdf
+Hostel Management Report.docx
+Hostel Residence Undertaking and License Agreement.pdf
+ilovepdf_compressed
+ilovepdf_compressed-2
+Image 03-03-26 at 2.32 PM.png
+Image 1.JPEG
+Image 1.pdf
+Image.jpg
+images.jpeg
+IMG_0065.HEIC
+IMG_0603.HEIC
+IMG_0657.HEIC
+IMG_0658.HEIC
+IMG_0659.HEIC
+IMG_0660.HEIC
+IMG_0661.HEIC
+IMG_0662.HEIC
+IMG_0939.HEIC
+IMG_0940.HEIC
+IMG_0948.HEIC
+IMG_0978.HEIC
+IMG_0979.HEIC
+IMG_1155.PNG
+IMG_1156.PNG
+IMG_1157.PNG
+IMG_1169.PNG
+IMG_1633.PNG
+IMG_1857.PNG
+IMG_7028C4C8EC91-1.jpeg
+IMG_7369.JPG
+IMG_7370.JPG
+IMG_7371.JPG
+IMG_7372.JPG
+IMG_7373.JPG
+IMG_7374.JPG
+IMG_7375.JPG
+IMG_7376.JPG
+IMG_7377.JPG
+IMG_7378.JPG
+IMG_7379.JPG
+IMG_7380.JPG
+IMG_7381.JPG
+IMG_7382.JPG
+IMG_7383.JPG
+IMG_7384.JPG
+IMG_7385.JPG
+IMG_7386.JPG
+IMG_7387.JPG
+IMG_7388.JPG
+IMG_7389.JPG
+IMG_7547.JPG
+IMG_7548.JPG
+IMG_9953.HEIC
+IMG-20260518-WA0056.jpg
+Income Certificate.pdf
+InnerPageFormatdocx__2026_02_09_12_17_50.docx
+Inventory-Management-System.pptx
+IPE_Lab_Manual -6010_compressed.docx
+IPE_Lab_Manual_2026pdf__2026_10_01_15_11_51.pdf
+java 11.pdf
+KIRAN ML
+labfinal.pdf
+Labsample.pdf
+mac.jpeg
+MADHAN - DSA LAB MANUAL.docx
+memory_allocation_simulator.cpp
+mermaid-diagram.png
+Mini task 8.docx
+Mini_Task2_BI_Suite_MySQL.sql
+Mini-Project-Math-Toolkit-in-C.pptx
+minor_project (1).cpp
+minor_project.cpp
+Monthly Expenses.png
+munesh.pdf
+mysql-workbench-community-8.0.46-macos-arm64.dmg
+na-suryudivi-1_0VrEI733.mp3
+Nagaraj.jpeg
+Nagaraj1.jpeg
+NAVADEEP CLA REPORT.docx
+newpranab.pdf
+NEXA-Baleno-Petrol-Manual-latestpdf-2.pdf
+NEXA-Baleno-Petrol-Manual-latestpdf.pdf
+NOTIFICATION FOR RECRUITMENT OF MARKETING OFFICERS IN JMGS I IN SPL CATEGORY ON REGULAR BASIS - DECLARATI
+Number_Check_Cpp_Source_Code.pdf
+OOP.pdf
+OOPCLabManualPrintFormatdocx__2026_02_09_12_18_11.pdf
+OSV_Practicals_1-14_Asif_Shaik.docx
+Patent - Invention Disclosure Form.docx
+PE.pdf
+PE6pptx__2026_03_30_17_11_33.pptx
+Pharmacy management system .pptx
+Pharmacy_Management_System_PPT.pptx
+Pharmacy-Management-System-using-Object-Oriented-Programming-in-C.pptx
+Pharmacy-Management-System.pptx.pptx
+PHOTO-2026-05-30-18-51-03.pdf
+PHOTO-2026-06-14-17-56-02.pdf
+PHOTO-2026-06-14-18-00-02.pdf
+PHOTO-2026-06-14-18-13-00.pdf
+PHOTO-2026-06-14-18-13-00.pdf.zip
+PHOTO-2026-07-21-19-27-21.jpg
+pranab
+Program_Fees_2026-27.pdf
+PWP_LAB_MANUAL_Sai_Charan_92500122009.docx
+PWP_LAB_MANUAL_Sai_Charan_92500122009.pdf
+pycharm-2026.1-aarch64.dmg
+pylearn_pro_debugged.py
+PyLearn_Pro_Final(1).zip
+pylearn_studio_ui_enhanced.py
+pylearn.db
+python_and_smart_attendance_cheat_sheet.pdf
+Re-assessment.pdf
+receipt-2.pdf
+receipt.pdf
+Redundancy_Audit
+reports
+Robotics_C20250604144237561.pdf
+Sadhu experiment 7.pdf.pdf
+Safe-Data-Processor.pptx.pptx
+saicharanlab-2.docx
+saicharanlab.docx
+sam CLA lab manual-2.docx
+sam CLA lab manual.docx
+Screenshot 2026-03-07 at 12.18.31.png
+Screenshot 2026-04-15 at 13.37.54.pdf
+screenshots
+Sem 1.PDF
+Sem 2.PDF
+Sem1.PDF
+Sem2.PDF
+Seme 1.PDF
+Semester 1.PDF
+Sigma12 Curriculum.pdf
+SIGNATURE.jpeg
+simulator
+smart_attendance_source_code_micro_text.pdf
+Smart_Attendance_Web.zip
+smart_attendance.zip
+Smart-Attendance-Auth-Upgrade-Windows11.zip
+Smart-Hospital-Management-System-Starter.zip
+Smart-Hostel-Management-System-using-C.pdf
+Smart-Hostel-Management-System-using-C.pptx
+STUDENT PROFILE MANGER.docx
+SURYA PPT.key
+table.py
+TemplateFINAL.pdf
+THE-DATA-ARCHITECT-RELATIONAL-DATABASE-DESIGN-AND-DATA-INDEPENDENCE-USING-MySQL.pdf
+THE-DATA-ARCHITECT-RELATIONAL-DATABASE-DESIGN-AND-DATA-INDEPENDENCE-USING-MySQL.pptx
+The-Hardened-Server.pdf
+translated_agreement.pdf
+TransportLayerRGpdf__2026_04_06_12_15_08.pdf
+UNIT 4 CODE.docx
+Unit1IntroductoryconceptsofDBMSpptx__2025_10_01_13_53_20pptx__2026_08_12_13_42_12.pptx
+Unit4_Largesamplepdf__2026_10_22_17_04_23.pdf
+Unit4SmallSamplepdf__2026_10_22_17_05_03.pdf
+Unit5_Banking_Transaction_Simulator.pptx
+Unknown-2.pdf
+Unknown-3.pdf
+Unknown-4.pdf
+Unknown-5.pdf
+Unknown.pdf
+Untitled document-2.pdf
+Untitled document.pdf
+Untitled.pages
+venv
+view.html
+vrllqhr..jpeg
+VSCode-darwin-arm64.dmg
+Web project.pdf.docx
+webcam-balloon-popper
+webcam-balloon-popper.zip
+weka-3-8-7-bellsoft-arm-osx.dmg
+welcome_to_colab.py
+WhatsApp Image 2026-05-04 at 18.10.29.jpeg
+WhatsApp Image 2026-05-13 at 19.01.24.jpeg
+WhatsApp Image 2026-05-27 at 13.19.12.jpeg
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % unzip FitTrack_Pro_Complete_Website.zip -d FitTrack_Pro
+unzip:  cannot find or open FitTrack_Pro_Complete_Website.zip, FitTrack_Pro_Complete_Website.zip.zip or FitTrack_Pro_Complete_Website.zip.ZIP.
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % ls
+\.pdf
+01AP0303_Programming_with_Python_Complete_Lab_Manual.pdf
+01AP0303_Project_Report_Preparation_Guideline.pdf
+0ffa2a1e-a9fa-4f69-9b59-1bc3a23bf9d8.docx
+1_sp-bse-CASH_INDEX_2026-05-27_13-10-36.png
+136205_e1c6e483.docx
+136205_e1c6e483.pdf
+136205_e1c6e48399.docx
+2026_04_02_17_46_11_760.pdf
+2026_04_02_22_49_34_456.pdf
+3.8.6.dmg
+4550944029_statement-2.pdf
+4550944029_statement.pdf
+Aadhar Cards
+Academics 01.15.52
+ai-realm-website.zip
+android-studio-panda4-patch1-mac_arm.dmg
+app.py
+Ass 1 @.pdf
+assignment_edited.pdf
+assignment_handwritten_edit.pdf
+Assignment2RandomVariableProbabilityDistributionpdf__2026_08_12_10_35_53.pdf
+Assignmentsdocx__2026_04_02_10_55_38.docx
+attendance_2026-11-07.csv
+attendance_2026-12-03_to_2026-12-03-2.xlsx
+attendance_2026-12-03_to_2026-12-03.xlsx
+attendance_2026-12-08_to_2026-12-08.xlsx
+attendance_web_project
+attendance_web.zip
+aws-academy-graduate-generative-ai-foundations-trai.png
+AWSAcademy12NEW20261119-20-f5w9lu.pdf
+Backup-codes-saicharanls999.txt
+BES FINAL.pdf.pdf
+Bonafide_compressed.pdf
+Bus .pptx
+capstone_python_learning_platform_complete_qa_ultra_micro.pdf
+certificates
+Chapter1_2_3pdf__2026_03_08_11_34_58.pdf
+Chapter1_Numbersystemandcodes_1pptx__2026_01_22_23_35_58.pptx
+Chapter1_Numbersystemandcodes_1pptx__2026_03_08_11_35_27.pptx
+Chapter456pptx__2026_03_08_11_36_33.pptx
+ChatGPT Image Apr 17, 2026 at 10_55_03 AM.png
+ChatGPT Image Aug 7, 2026 at 06_12_56 PM.png
+ChatGPT Image Aug 7, 2026 at 06_19_00 PM.png
+ChatGPT Image Aug 7, 2026 at 06_28_51 PM.png
+ChatGPT Image Aug 7, 2026 at 06_53_29 PM.png
+ChatGPT Image Aug 7, 2026 at 06_53_30 PM.png
+ChatGPT Image Jul 18, 2026 at 06_06_02 PM.png
+ChatGPT Image Jul 18, 2026 at 06_06_28 PM.png
+ChatGPT Image Jul 18, 2026 at 06_11_20 PM.png
+ChatGPT Image Mar 21, 2026 at 02_02_29 AM.png
+ChatGPT Image Mar 25, 2026 at 10_18_56 AM.png
+ChatGPT Image Mar 25, 2026 at 10_21_32 AM.png
+ChatGPT Image Mar 5, 2026 at 01_43_03 AM.png
+Cheque.jpeg
+CLA MAJOR PROJECT REPORT 6025 om.pdf
+Claude-2.dmg
+Claude.dmg
+Codex.dmg
+copy_of_welcome_to_colab.py
+Correlation_and_Regression.pptx
+Correlation-and-Regression.pptx
+CSS Part1 (Qs) (1).pdf
+DB.Browser.for.SQLite-v3.13.1.dmg
+DBMS (Mini Project-6).pptx
+DBMS (Minor Project-1).pptx
+dbms code of unit-1.docx
+DBMS.pdf
+DBMS01AP0302bplpdf__2026_07_23_12_00_21.pdf
+Discord.dmg
+DocScanner 15 Apr 2026 9-38 pm.pdf
+drive-download-20260411T060614Z-3-001
+DS.pdf
+DSA - 01AP0301-2.pdf
+DSA - 01AP0301-3.pdf
+DSA - 01AP0301-4.pdf
+DSA - 01AP0301-5.pdf
+DSA - 01AP0301.pdf
+DSA - 2.pdf
+DSA EXPEEEE
+DSA Mini Task - 1.docx
+DSA Mini Task - 2.docx
+DSA_EXP-4,5,6 padma.pdf
+DSA.pdf
+E96A699C-1CD4-42DD-AF35-3F2E68E47302.MP4
+Employee_Diagram.drawio
+Employee_Management_System_ER_Diagram.drawio
+Employee_Management_System_Hackathon_PPT.pptx
+Exp_ 6_student.docx
+Exp_5s-2.docx
+Exp_5s.docx
+Exp-1.docx
+Exp-2(3).docx
+Exp1.ipynb
+Fee Structure_compressed_compressed.pdf
+Fee Structure_compressed-2.pdf
+Fee Structure_compressed.pdf
+fee structure.pdf
+FeesDetail-2.PDF
+FeesDetail.PDF
+file encryptor.pptx
+File_Encryptor_Presentation.pptx
+files.zip
+final c.pdf.pdf
+FINAL LAB C++
+foodiehub_gui.py
+foodiehub.db
+Gemini_Generated_Image_dlccl5dlccl5dlcc.png
+Gemini_Generated_Image_tok92btok92btok9.png
+GUNA_removed-2.pdf
+GUNA_removed.pdf
+Hospital Management System copy.pptx
+HospitalManagementSystem.pptx
+Hostel Fee Notice 2026-27.pdf
+Hostel Management Report-2.docx
+Hostel Management Report-2.pdf
+Hostel Management Report.docx
+Hostel Residence Undertaking and License Agreement.pdf
+ilovepdf_compressed
+ilovepdf_compressed-2
+Image 03-03-26 at 2.32 PM.png
+Image 1.JPEG
+Image 1.pdf
+Image.jpg
+images.jpeg
+IMG_0065.HEIC
+IMG_0603.HEIC
+IMG_0657.HEIC
+IMG_0658.HEIC
+IMG_0659.HEIC
+IMG_0660.HEIC
+IMG_0661.HEIC
+IMG_0662.HEIC
+IMG_0939.HEIC
+IMG_0940.HEIC
+IMG_0948.HEIC
+IMG_0978.HEIC
+IMG_0979.HEIC
+IMG_1155.PNG
+IMG_1156.PNG
+IMG_1157.PNG
+IMG_1169.PNG
+IMG_1633.PNG
+IMG_1857.PNG
+IMG_7028C4C8EC91-1.jpeg
+IMG_7369.JPG
+IMG_7370.JPG
+IMG_7371.JPG
+IMG_7372.JPG
+IMG_7373.JPG
+IMG_7374.JPG
+IMG_7375.JPG
+IMG_7376.JPG
+IMG_7377.JPG
+IMG_7378.JPG
+IMG_7379.JPG
+IMG_7380.JPG
+IMG_7381.JPG
+IMG_7382.JPG
+IMG_7383.JPG
+IMG_7384.JPG
+IMG_7385.JPG
+IMG_7386.JPG
+IMG_7387.JPG
+IMG_7388.JPG
+IMG_7389.JPG
+IMG_7547.JPG
+IMG_7548.JPG
+IMG_9953.HEIC
+IMG-20260518-WA0056.jpg
+Income Certificate.pdf
+InnerPageFormatdocx__2026_02_09_12_17_50.docx
+Inventory-Management-System.pptx
+IPE_Lab_Manual -6010_compressed.docx
+IPE_Lab_Manual_2026pdf__2026_10_01_15_11_51.pdf
+java 11.pdf
+KIRAN ML
+labfinal.pdf
+Labsample.pdf
+mac.jpeg
+MADHAN - DSA LAB MANUAL.docx
+memory_allocation_simulator.cpp
+mermaid-diagram.png
+Mini task 8.docx
+Mini_Task2_BI_Suite_MySQL.sql
+Mini-Project-Math-Toolkit-in-C.pptx
+minor_project (1).cpp
+minor_project.cpp
+Monthly Expenses.png
+munesh.pdf
+mysql-workbench-community-8.0.46-macos-arm64.dmg
+na-suryudivi-1_0VrEI733.mp3
+Nagaraj.jpeg
+Nagaraj1.jpeg
+NAVADEEP CLA REPORT.docx
+newpranab.pdf
+NEXA-Baleno-Petrol-Manual-latestpdf-2.pdf
+NEXA-Baleno-Petrol-Manual-latestpdf.pdf
+NOTIFICATION FOR RECRUITMENT OF MARKETING OFFICERS IN JMGS I IN SPL CATEGORY ON REGULAR BASIS - DECLARATI
+Number_Check_Cpp_Source_Code.pdf
+OOP.pdf
+OOPCLabManualPrintFormatdocx__2026_02_09_12_18_11.pdf
+OSV_Practicals_1-14_Asif_Shaik.docx
+Patent - Invention Disclosure Form.docx
+PE.pdf
+PE6pptx__2026_03_30_17_11_33.pptx
+Pharmacy management system .pptx
+Pharmacy_Management_System_PPT.pptx
+Pharmacy-Management-System-using-Object-Oriented-Programming-in-C.pptx
+Pharmacy-Management-System.pptx.pptx
+PHOTO-2026-05-30-18-51-03.pdf
+PHOTO-2026-06-14-17-56-02.pdf
+PHOTO-2026-06-14-18-00-02.pdf
+PHOTO-2026-06-14-18-13-00.pdf
+PHOTO-2026-06-14-18-13-00.pdf.zip
+PHOTO-2026-07-21-19-27-21.jpg
+pranab
+Program_Fees_2026-27.pdf
+PWP_LAB_MANUAL_Sai_Charan_92500122009.docx
+PWP_LAB_MANUAL_Sai_Charan_92500122009.pdf
+pycharm-2026.1-aarch64.dmg
+pylearn_pro_debugged.py
+PyLearn_Pro_Final(1).zip
+pylearn_studio_ui_enhanced.py
+pylearn.db
+python_and_smart_attendance_cheat_sheet.pdf
+Re-assessment.pdf
+receipt-2.pdf
+receipt.pdf
+Redundancy_Audit
+reports
+Robotics_C20250604144237561.pdf
+Sadhu experiment 7.pdf.pdf
+Safe-Data-Processor.pptx.pptx
+saicharanlab-2.docx
+saicharanlab.docx
+sam CLA lab manual-2.docx
+sam CLA lab manual.docx
+Screenshot 2026-03-07 at 12.18.31.png
+Screenshot 2026-04-15 at 13.37.54.pdf
+screenshots
+Sem 1.PDF
+Sem 2.PDF
+Sem1.PDF
+Sem2.PDF
+Seme 1.PDF
+Semester 1.PDF
+Sigma12 Curriculum.pdf
+SIGNATURE.jpeg
+simulator
+smart_attendance_source_code_micro_text.pdf
+Smart_Attendance_Web.zip
+smart_attendance.zip
+Smart-Attendance-Auth-Upgrade-Windows11.zip
+Smart-Hospital-Management-System-Starter.zip
+Smart-Hostel-Management-System-using-C.pdf
+Smart-Hostel-Management-System-using-C.pptx
+STUDENT PROFILE MANGER.docx
+SURYA PPT.key
+table.py
+TemplateFINAL.pdf
+THE-DATA-ARCHITECT-RELATIONAL-DATABASE-DESIGN-AND-DATA-INDEPENDENCE-USING-MySQL.pdf
+THE-DATA-ARCHITECT-RELATIONAL-DATABASE-DESIGN-AND-DATA-INDEPENDENCE-USING-MySQL.pptx
+The-Hardened-Server.pdf
+translated_agreement.pdf
+TransportLayerRGpdf__2026_04_06_12_15_08.pdf
+UNIT 4 CODE.docx
+Unit1IntroductoryconceptsofDBMSpptx__2025_10_01_13_53_20pptx__2026_08_12_13_42_12.pptx
+Unit4_Largesamplepdf__2026_10_22_17_04_23.pdf
+Unit4SmallSamplepdf__2026_10_22_17_05_03.pdf
+Unit5_Banking_Transaction_Simulator.pptx
+Unknown-2.pdf
+Unknown-3.pdf
+Unknown-4.pdf
+Unknown-5.pdf
+Unknown.pdf
+Untitled document-2.pdf
+Untitled document.pdf
+Untitled.pages
+venv
+view.html
+vrllqhr..jpeg
+VSCode-darwin-arm64.dmg
+Web project.pdf.docx
+webcam-balloon-popper
+webcam-balloon-popper.zip
+weka-3-8-7-bellsoft-arm-osx.dmg
+welcome_to_colab.py
+WhatsApp Image 2026-05-04 at 18.10.29.jpeg
+WhatsApp Image 2026-05-13 at 19.01.24.jpeg
+WhatsApp Image 2026-05-27 at 13.19.12.jpeg
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % python3 -m venv venv
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % source venv/bin/activate
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % pip install -r requirements.txt
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'
+(venv) saicharanls@sais-MacBook-Air-1654 Downloads % cd ~/Desktop/FitTrack_Pro_Complete_Website
+(venv) saicharanls@sais-MacBook-Air-1654 FitTrack_Pro_Complete_Website % ls
+app.py			README.md		requirements.txt	templates
+Procfile		render.yaml		static
+(venv) saicharanls@sais-MacBook-Air-1654 FitTrack_Pro_Complete_Website % pip install -r requirements.txt
+Collecting Flask==3.1.1 (from -r requirements.txt (line 1))
+  Downloading flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 2))
+  Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+Collecting gunicorn==23.0.0 (from -r requirements.txt (line 3))
+  Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+Collecting psycopg==3.2.9 (from psycopg[binary]==3.2.9->-r requirements.txt (line 4))
+  Downloading psycopg-3.2.9-py3-none-any.whl.metadata (4.5 kB)
+Collecting blinker>=1.9.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached markupsafe-3.0.4-cp314-cp314-macosx_11_0_arm64.whl.metadata (2.7 kB)
+Collecting werkzeug>=3.1.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting sqlalchemy>=2.0.16 (from Flask-SQLAlchemy==3.1.1->-r requirements.txt (line 2))
+  Downloading sqlalchemy-2.1.10-cp314-cp314-macosx_11_0_arm64.whl.metadata (9.7 kB)
+Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 3))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+INFO: pip is looking at multiple versions of psycopg[binary] to determine which version is compatible with other requirements. This could take a while.
+ERROR: Could not find a version that satisfies the requirement psycopg-binary==3.2.9; implementation_name != "pypy" and extra == "binary" (from psycopg[binary]) (from versions: 3.2.10, 3.2.11, 3.2.12, 3.2.13, 3.3.0, 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.3.5, 3.3.6, 3.3.7, 3.3.8, 3.3.9, 3.3.10)
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ERROR: No matching distribution found for psycopg-binary==3.2.9; implementation_name != "pypy" and extra == "binary"
+(venv) saicharanls@sais-MacBook-Air-1654 FitTrack_Pro_Complete_Website % python3 app.py
+Traceback (most recent call last):
+  File "/Users/saicharanls/Desktop/FitTrack_Pro_Complete_Website/app.py", line 7, in <module>
+    from flask import Flask, render_template, request, redirect, url_for, flash, session, Response
+ModuleNotFoundError: No module named 'flask'
+(venv) saicharanls@sais-MacBook-Air-1654 FitTrack_Pro_Complete_Website % nano requirements.txt
+
+  UW PICO 5.09                                     File: requirements.txt                                     Modified  
+
+            
+Flask==3.1.1           
+Flask-SQLAlchemy==3.1.1
+gunicorn==23.0.0      
+psycopg[binary]>=3.2.10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^G Get Help         ^O WriteOut         ^R Read File        ^Y Prev Pg          ^K Cut Text         ^C Cur Pos          
+^X Exit             ^J Justify          ^W Where is         ^V Next Pg          ^U UnCut Text       ^T To Spell        
