@@ -26,6 +26,8 @@ python app.py
 
 Visit http://127.0.0.1:5000
 
+For Deployed Version Visit Our primary URL https://fittrack-pro-6x7z.onrender.com
+
 ## Deploy on Render
 1. Create a GitHub repository and upload the **contents** of this folder (app.py, templates/, static/, requirements.txt, render.yaml, Procfile, README.md).
 2. Sign in to Render and choose **New + → Blueprint**.
